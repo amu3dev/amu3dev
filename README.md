@@ -17,6 +17,10 @@ My working style is simple: frame the problem, test the smallest useful slice, a
 
 ## Products & projects
 
+**Independent Product & Software Engineer · Oct 2024–Present**
+
+Products, developer tools and prototypes from my independent work.
+
 | Project | What it demonstrates |
 | --- | --- |
 | **[Focus Galaxy](https://github.com/amu3dev/project-showcases/blob/main/projects/focus-galaxy.md)** · [Live demo](https://focus-galaxy.amu3dev.workers.dev/) | Local-first visual priority planner and installable PWA; 20 celestial designs and 9 editable starting worlds. |
@@ -40,9 +44,15 @@ Private-source products are presented in the **[public documentation showcase](h
 
 ## Engineering & leadership experience
 
-- **EdTech / TQWEEM Masr, CTO:** led a Python-based assessment platform covering nine grade levels; grew the internal development team from approximately 3 to 10 developers, improved teacher-authoring workflows and aligned stakeholders on a feasible first release.
-- **Telecom / FastForward.ai:** delivered mobile-first service journeys and API integrations; reusable templates increased personal campaign delivery from approximately one per week to three or four per day at peak.
-- **Simplative, Co-Founder & Engineering Manager:** built and led a multidisciplinary team delivering web, mobile, learning, ERP/CRM and enterprise workflow solutions.
+- **higher//faster | Swashly — Software Engineer, Product Development · Jun–Dec 2023:** re-engineered a B2B telecom campaign platform as one of two engineers taking over from larger development teams, simplifying legacy architecture and supporting pre-launch readiness.
+- **FastForward.ai — Software Engineer · Sep 2020–Aug 2022:** delivered mobile-first service journeys and API integrations; reusable templates increased personal campaign delivery from approximately one per week to three or four per day at peak.
+- **Knowledge Officer — Product Management Scholar · Jun–Sep 2020:** Meta-sponsored product-management scholarship; graduated with distinction.
+- **Simplative — Technology & Product Consultant · Sep 2018–Jun 2020:** supported architecture, product delivery, cloud adoption and engineering/QA practices for startups and SMEs.
+- **TQWEEM Masr — CTO · Apr 2017–Sep 2018:** led a Python-based assessment platform covering nine grade levels; grew the internal development team from approximately 3 to 10 developers, improved teacher-authoring workflows and aligned stakeholders on a feasible first release.
+- **Simplative — Co-Founder & Engineering Manager · Jul 2014–Apr 2017:** built and led a multidisciplinary team delivering web, mobile, learning, ERP/CRM and enterprise workflow solutions.
+- **TMX Technology Solutions — CTO · Oct 2013–Jun 2014:** led prepaid telecom platforms and value-added services across in-house and offshore teams.
+- **Simplative — Co-Founder · Jan 2012–Sep 2013:** co-founded an open-source solutions venture.
+- **Earlier enterprise engineering · Aug 2001–Dec 2011:** enterprise Java development, instruction, ERP/CRM delivery and IT consulting.
 
 ## Toolkit
 
