@@ -1,39 +1,62 @@
 # Ahmed Yosry
 
-**I build evidence-backed AI products and developer tools—from product framing and technical direction to reliable implementation.**
+**Technical Product & Engineering Leader | AI Product Management | 0→1 Product Delivery | Former CTO | Hands-on Builder**
 
-[Portfolio](https://ahmedyosry.amu3dev.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/amyosry/)
+I bring 20+ years of experience turning complex technology into useful products across AI, SaaS, telecom, EdTech and enterprise systems. I combine product discovery and roadmap ownership with engineering leadership, architecture and hands-on delivery.
+
+[Portfolio](https://ahmedyosry.amu3dev.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/amyosry/) · [Project showcases](https://github.com/amu3dev/project-showcases) · [Technical writing](https://gist.github.com/amu3dev)
 
 My working style is simple: frame the problem, test the smallest useful slice, and ship maintainable systems with human review where the stakes require it.
 
 ## What I'm focused on
 
-- AI products with clear evidence, human review, and trustworthy behavior
-- Developer tools and MCP workflows that make model collaboration safer and more useful
-- 0→1 product discovery, system design, and pragmatic delivery
+- Trustworthy, evidence-backed AI products and decision support
+- Developer tools, MCP integrations and supervised multi-agent engineering workflows
+- 0→1 product discovery, cross-platform web and mobile experiences, and pragmatic delivery
+- Engineering leadership that balances autonomy, accountability and technical quality
 
-## Flagship evidence
+## Products & projects
 
-- **[ProofLayer](https://github.com/amu3dev/prooflayer)** — Evidence-backed resume and profile outputs from local source material. [Architecture](https://github.com/amu3dev/prooflayer/blob/main/docs/architecture/PIPELINE_ARCHITECTURE.md) · [release](https://github.com/amu3dev/prooflayer/releases/tag/v0.2.0)
-- **SignalBoard (private)** — Workspace-aware contextual intelligence for evidence-linked executive briefings.
-- **[Gemini Consultant MCP](https://github.com/amu3dev/gemini-consultant-mcp)** — Bounded Gemini second opinions with model provenance and no silent fallback. [CI](https://github.com/amu3dev/gemini-consultant-mcp/actions/workflows/ci.yml) · [release](https://github.com/amu3dev/gemini-consultant-mcp/releases/tag/v1.0.0)
+| Project | What it demonstrates |
+| --- | --- |
+| **[Focus Galaxy](https://github.com/amu3dev/project-showcases/blob/main/projects/focus-galaxy.md)** · [Live demo](https://focus-galaxy.amu3dev.workers.dev/) | Local-first visual priority planner and installable PWA; 20 celestial designs and 9 editable starting worlds. |
+| **[Gemini Consultant MCP](https://github.com/amu3dev/gemini-consultant-mcp)** · [Release](https://github.com/amu3dev/gemini-consultant-mcp/releases/tag/v1.0.0) | Two least-authority review tools with explicit model provenance, no silent fallback, and 28 automated tests. |
+| **[Codex Consultant MCP](https://github.com/amu3dev/codex-consultant)** | Read-only-by-default bridge exposing three consultation and review tools through MCP, with offline/live protocol checks. |
+| **[Zekr](https://github.com/amu3dev/Zekr)** | Arabic-first offline tasbeeh app; six themes, guided routines and 79 documented passing unit tests. |
+| **[ProofLayer](https://github.com/amu3dev/prooflayer)** · [Architecture](https://github.com/amu3dev/prooflayer/blob/main/docs/architecture/PIPELINE_ARCHITECTURE.md) · [Release](https://github.com/amu3dev/prooflayer/releases/tag/v0.2.0) | Local-first career evidence system with auditable claims, human-reviewed matching and deterministic document exports. |
+| **[SignalBoard](https://github.com/amu3dev/project-showcases/blob/main/projects/signalboard.md)** | Workspace-aware contextual intelligence, evidence-linked executive briefings and traceable recommendations; 18/18 API and 10/10 workspace/access checks documented. |
+| **[Origin & Oak](https://github.com/amu3dev/OriginAndOak)** · [Live demo](https://originandoak.amu3dev.workers.dev/) | Bilingual storefront prototype with customization, simulated checkout, cart and rewards. |
+| **[BellyDanceForUrAI](https://github.com/amu3dev/project-showcases/blob/main/projects/bellydanceforurai.md)** · [Live demo](https://bellydanceforurai.amu3dev.workers.dev/) | Bilingual interactive satire on human–AI collaboration with six playable scenes, a hidden workshop and offline PWA support. |
+| **[NOCTURNE](https://github.com/amu3dev/project-showcases/blob/main/projects/nocturne.md)** | Immersive responsive web experience with WebGL shaders, animation, synthesized audio and reduced-motion support. |
+| **[Imaginary World](https://github.com/amu3dev/imaginary-world)** | Bilingual interactive storybook with five hand-drawn characters, three story finales and 72/72 documented browser checks. |
+| **[Mobile AI/AR research](https://github.com/amu3dev/project-showcases/blob/main/projects/mobile-ai-ar.md)** | InSightARLeans51 and related React Native prototypes exploring camera-based object detection, contextual overlays and model selection. |
+| **[Healthy Meal RN](https://github.com/amu3dev/healthy_meal_rn)** · [CI](https://github.com/amu3dev/healthy_meal_rn/actions/workflows/ci.yml) | Preference-aware Expo meal flows with local persistence and 68 documented automated tests across 12 suites. |
+| **[LifeLoop](https://github.com/amu3dev/lifeloop)** | Local-first daily focus and reflection app with adaptive timers and 103 documented automated tests across eight suites. |
+| **[Advisory Platform & Portfolio](https://github.com/amu3dev/project-showcases/blob/main/projects/advisory-portfolio.md)** | Founder and enterprise advisory engagement models, reusable proposals and consulting website. |
+| **[Hermes–Codex Supervisor](https://github.com/amu3dev/hermes-codex-supervisor)** | Read-only supervision bridge for independent Codex review of Hermes activity and human-controlled escalation. |
+| **[Mobile & Web Prototypes](https://github.com/amu3dev/project-showcases/blob/main/projects/mobile-web-prototypes.md)** | Foundational mobile games, goal tracking, task management and web experiments. |
 
-## Supporting evidence
+Private-source products are presented in the **[public documentation showcase](https://github.com/amu3dev/project-showcases)** with real product screenshots and project context, without exposing their application source.
 
-- **[Origin & Oak](https://github.com/amu3dev/OriginAndOak)** — Interactive bilingual storefront concept with a live demo. [Live demo](https://originandoak.amu3dev.workers.dev/)
-- **[Healthy Meal RN](https://github.com/amu3dev/healthy_meal_rn)** — Tested Expo meal flow with local persistence. [CI](https://github.com/amu3dev/healthy_meal_rn/actions/workflows/ci.yml) · [demo](https://github.com/amu3dev/healthy_meal_rn/blob/master/docs/screenshots/demo.gif)
-- **Smart Lens / InSightARLeans51 (private; name mapping conditional)** — Supporting evidence only.
+## Engineering & leadership experience
 
-## Optional experimental evidence
-
-- **[Focus Galaxy](https://github.com/amu3dev/focus-galaxy)** — Experimental MVP for visual task prioritization. Synthetic product proof is included in the README. [Source](https://github.com/amu3dev/focus-galaxy)
+- **EdTech / TQWEEM Masr, CTO:** led a Python-based assessment platform covering nine grade levels; grew the internal development team from approximately 3 to 10 developers, improved teacher-authoring workflows and aligned stakeholders on a feasible first release.
+- **Telecom / FastForward.ai:** delivered mobile-first service journeys and API integrations; reusable templates increased personal campaign delivery from approximately one per week to three or four per day at peak.
+- **Simplative, Co-Founder & Engineering Manager:** built and led a multidisciplinary team delivering web, mobile, learning, ERP/CRM and enterprise workflow solutions.
 
 ## Toolkit
 
-TypeScript · JavaScript · Python · React · React Native · Next.js · Node.js · MCP · GraphQL · Docker
+- **Languages:** Java · JavaScript · TypeScript
+- **Backend & integrations:** Node.js · Hibernate · REST APIs · GraphQL · telecom APIs · payment gateways
+- **Web & mobile:** React · React Native · Expo · Vue.js · Astro · Next.js · PWA
+- **Data & delivery:** SQL Server · PostgreSQL · Supabase · MongoDB · AWS EC2 · Cloudflare Workers · Docker · GitHub Actions · CI/CD
+- **Testing & applied ML:** Vitest · Jest · TensorFlow.js
+- **AI model families:** GPT · Gemini · Claude
+- **AI engineering tools:** Codex · Claude Code · Gemini CLI · Antigravity · GitHub Copilot CLI
+- **Agentic infrastructure:** MCP · Hermes (agent harness) · supervised multi-agent orchestration
 
 ## Working style
 
 Evidence over hype. Small, testable increments. Human approval where the stakes require it.
 
-Open to conversations about AI product leadership, developer tools, and hands-on engineering leadership.
+Open to conversations about AI product leadership, technical product management, and hands-on engineering leadership.
