@@ -19,28 +19,36 @@ My working style is simple: frame the problem, test the smallest useful slice, a
 
 **Independent Product & Software Engineer · Oct 2024–Present**
 
-Products, developer tools and prototypes from my independent work.
+Independent products and developer tools across AI, SaaS, mobile and web, with selected MIT-licensed community releases and separate proprietary product development.
+
+### Proprietary product development & engineering
 
 | Project | What it demonstrates |
 | --- | --- |
+| **[SignalBoard](https://github.com/amu3dev/project-showcases/blob/main/projects/signalboard.md)** | Workspace-aware contextual intelligence, evidence-linked executive briefings and traceable recommendations; 18/18 API and 10/10 workspace/access checks documented. |
 | **[Focus Galaxy](https://github.com/amu3dev/project-showcases/blob/main/projects/focus-galaxy.md)** · [Live demo](https://focus-galaxy.amu3dev.workers.dev/) | Local-first visual priority planner and installable PWA; 20 celestial designs and 9 editable starting worlds. |
+| **[Hermes–Codex Supervisor](https://github.com/amu3dev/project-showcases/blob/main/projects/hermes-codex-supervisor.md)** | Read-only supervision bridge for independent Codex review of Hermes activity and human-controlled escalation. |
+| **[InSightARLeans51](https://github.com/amu3dev/project-showcases/blob/main/projects/mobile-ai-ar.md)** | Mobile AI/AR prototype evolved through ThinkSight iterations, integrating camera-based object detection, contextual overlays, model selection and snapshot/sharing flows. |
+| **[Advisory Platform & Portfolio](https://github.com/amu3dev/project-showcases/blob/main/projects/advisory-portfolio.md)** | Founder and enterprise advisory engagement models, reusable proposals and consulting website. |
+| **[Origin & Oak](https://github.com/amu3dev/project-showcases/blob/main/projects/origin-and-oak.md)** · [Live demo](https://originandoak.amu3dev.workers.dev/) | Bilingual storefront prototype with customization, simulated checkout, cart and rewards. |
+| **[LifeLoop](https://github.com/amu3dev/project-showcases/blob/main/projects/private-product-prototypes.md#lifeloop)** | Local-first daily focus and reflection app with adaptive timers and 103 documented automated tests across eight suites. |
+| **[Healthy Meal RN](https://github.com/amu3dev/project-showcases/blob/main/projects/private-product-prototypes.md#healthy-meal)** | Preference-aware Expo meal flows with local persistence and 68 documented automated tests across 12 suites. |
+| **[BellyDanceForUrAI](https://github.com/amu3dev/project-showcases/blob/main/projects/bellydanceforurai.md)** · [Live demo](https://bellydanceforurai.amu3dev.workers.dev/) | Bilingual interactive satire on human–AI collaboration with six playable scenes, a hidden workshop and offline PWA support. |
+| **[Imaginary World](https://github.com/amu3dev/project-showcases/blob/main/projects/private-product-prototypes.md#imaginary-world)** · [Live demo](https://imaginary-world.amu3dev.workers.dev/) | Bilingual interactive storybook with five hand-drawn characters, three story finales and 72/72 documented browser checks. |
+| **[NOCTURNE](https://github.com/amu3dev/project-showcases/blob/main/projects/nocturne.md)** · [Live demo](https://nocturne.amu3dev.workers.dev/) | Immersive responsive web experience with WebGL shaders, animation, synthesized audio and reduced-motion support. |
+
+Private-source products are presented in the [public documentation showcase](https://github.com/amu3dev/project-showcases) and approved live demonstrations. Their implementation and detailed commercial plans remain private; demos do not license proprietary source or imply commercial launch.
+
+### Open-source community contributions (MIT)
+
+| Community edition | What it demonstrates |
+| --- | --- |
 | **[Gemini Consultant MCP](https://github.com/amu3dev/gemini-consultant-mcp)** · [Release](https://github.com/amu3dev/gemini-consultant-mcp/releases/tag/v1.0.0) | Two least-authority review tools with explicit model provenance, no silent fallback, and 28 automated tests. |
+| **[ProofLayer](https://github.com/amu3dev/prooflayer)** · [Architecture](https://github.com/amu3dev/prooflayer/blob/main/docs/architecture/PIPELINE_ARCHITECTURE.md) · [Release](https://github.com/amu3dev/prooflayer/releases/tag/v0.2.0) | Local-first career evidence system with auditable claims, human-reviewed matching and deterministic document exports. |
 | **[Codex Consultant MCP](https://github.com/amu3dev/codex-consultant)** | Read-only-by-default bridge exposing three consultation and review tools through MCP, with offline/live protocol checks. |
 | **[Zekr](https://github.com/amu3dev/Zekr)** | Arabic-first offline tasbeeh app; six themes, guided routines and 79 documented passing unit tests. |
-| **[ProofLayer](https://github.com/amu3dev/prooflayer)** · [Architecture](https://github.com/amu3dev/prooflayer/blob/main/docs/architecture/PIPELINE_ARCHITECTURE.md) · [Release](https://github.com/amu3dev/prooflayer/releases/tag/v0.2.0) | Local-first career evidence system with auditable claims, human-reviewed matching and deterministic document exports. |
-| **[SignalBoard](https://github.com/amu3dev/project-showcases/blob/main/projects/signalboard.md)** | Workspace-aware contextual intelligence, evidence-linked executive briefings and traceable recommendations; 18/18 API and 10/10 workspace/access checks documented. |
-| **[Origin & Oak](https://github.com/amu3dev/OriginAndOak)** · [Live demo](https://originandoak.amu3dev.workers.dev/) | Bilingual storefront prototype with customization, simulated checkout, cart and rewards. |
-| **[BellyDanceForUrAI](https://github.com/amu3dev/project-showcases/blob/main/projects/bellydanceforurai.md)** · [Live demo](https://bellydanceforurai.amu3dev.workers.dev/) | Bilingual interactive satire on human–AI collaboration with six playable scenes, a hidden workshop and offline PWA support. |
-| **[NOCTURNE](https://github.com/amu3dev/project-showcases/blob/main/projects/nocturne.md)** | Immersive responsive web experience with WebGL shaders, animation, synthesized audio and reduced-motion support. |
-| **[Imaginary World](https://github.com/amu3dev/imaginary-world)** | Bilingual interactive storybook with five hand-drawn characters, three story finales and 72/72 documented browser checks. |
-| **[InSightARLeans51](https://github.com/amu3dev/project-showcases/blob/main/projects/mobile-ai-ar.md)** | Mobile AI/AR prototype evolved through ThinkSight iterations, integrating camera-based object detection, contextual overlays, model selection and snapshot/sharing flows. |
-| **[Healthy Meal RN](https://github.com/amu3dev/healthy_meal_rn)** · [CI](https://github.com/amu3dev/healthy_meal_rn/actions/workflows/ci.yml) | Preference-aware Expo meal flows with local persistence and 68 documented automated tests across 12 suites. |
-| **[LifeLoop](https://github.com/amu3dev/lifeloop)** | Local-first daily focus and reflection app with adaptive timers and 103 documented automated tests across eight suites. |
-| **[Advisory Platform & Portfolio](https://github.com/amu3dev/project-showcases/blob/main/projects/advisory-portfolio.md)** | Founder and enterprise advisory engagement models, reusable proposals and consulting website. |
-| **[Hermes–Codex Supervisor](https://github.com/amu3dev/hermes-codex-supervisor)** | Read-only supervision bridge for independent Codex review of Hermes activity and human-controlled escalation. |
-| **[Mobile & Web Prototypes](https://github.com/amu3dev/project-showcases/blob/main/projects/mobile-web-prototypes.md)** | Foundational mobile games, goal tracking, task management and web experiments. |
 
-Private-source products are presented in the **[public documentation showcase](https://github.com/amu3dev/project-showcases)** with real product screenshots and project context, without exposing their application source.
+The four public editions above are MIT-licensed community contributions. Each has a separate private commercial development track; future proprietary additions and detailed plans are not part of the community edition. Prior MIT and third-party rights remain unchanged.
 
 ## Engineering & leadership experience
 
